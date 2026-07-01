@@ -1,0 +1,42 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.eggs/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Virtual environments ---
+venv/
+env/
+.venv/
+
+# --- Environment variables / secrets ---
+.env
+*.env
+config.ini
+secrets.json
+
+# --- Data files (often large / sensitive, don't push to GitHub) ---
+*.csv
+*.xlsx
+*.xls
+data/raw/
+data/processed/
+cleaned_transactions.csv
+
+# --- Power BI ---
+*.pbix.bak
+~$*.pbix
+
+# --- OS / Editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Logs ---
